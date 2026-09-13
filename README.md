@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="1200" height="675" alt="5927911" src="https://github.com/user-attachments/assets/1467e8f8-86ad-47f3-a857-b29530e26764" />
+<img width="1280" height="718" alt="hj" src="https://github.com/user-attachments/assets/4ff32a8f-bfbe-4c44-b829-bfb5d62f171a" />
+
 
 ## 𝓗𝓮𝓵𝓵𝓸 𝓣𝓱𝓮𝓻𝓮, 𝓘𝓶 𝓢𝓲𝓵𝓿𝓮𝓻𝓬𝓸𝓻𝓮 💫
 # "𝓣𝓱𝓮 𝓶𝓪𝓰𝓷𝓲𝓯𝓲𝓬𝓮𝓷𝓬𝓮 𝓸𝓯 𝓢𝓲𝓵𝓿𝓮𝓻 𝓻𝓮𝓶𝓪𝓲𝓷𝓼 𝓮𝓼𝓼𝓮𝓷𝓬𝓮."
