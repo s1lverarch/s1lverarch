@@ -1,111 +1,69 @@
 <div align="center">
 
-<img width="1280" height="718" alt="hj" src="https://github.com/user-attachments/assets/4ff32a8f-bfbe-4c44-b829-bfb5d62f171a" />
-
-
-## 𝓗𝓮𝓵𝓵𝓸 𝓣𝓱𝓮𝓻𝓮, 𝓘𝓶 𝓢𝓲𝓵𝓿𝓮𝓻𝓬𝓸𝓻𝓮 💫
-# "𝓣𝓱𝓮 𝓶𝓪𝓰𝓷𝓲𝓯𝓲𝓬𝓮𝓷𝓬𝓮 𝓸𝓯 𝓢𝓲𝓵𝓿𝓮𝓻 𝓻𝓮𝓶𝓪𝓲𝓷𝓼 𝓮𝓼𝓼𝓮𝓷𝓬𝓮."
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4DA6FF&center=true&vCenter=true&width=600&lines=Systems+Architect;OS+Designer;Just+a+Dev;Building+tools+that+just+work." alt="Typing SVG" />
-
-<br/>
-
-[![](https://visitcount.itsvg.in/api?id=s1lverarch&label=Profile%20Views&color=1&icon=5&pretty=true)](https://visitcount.itsvg.in)
-
-</div>
-
-
-## `$ 𝓬𝓪𝓽 ~/𝓹𝓻𝓸𝓳𝓮𝓬𝓽𝓼`
-
-<div align="center">
-
-![𝓖𝓸](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![𝓹𝔂𝓽𝓱𝓸𝓷](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![𝒷𝒶𝓈𝒽](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![𝓗𝓣𝓜𝓛](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![𝓒𝓢𝓢](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![𝓛𝓲𝓷𝓾𝔁](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![𝓐𝓻𝓬𝓱𝓛𝓲𝓷𝓾𝔁 ](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![𝓖𝓲𝓽](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+<img width="900" height="500" alt="screenshot_20261107_205539-region" src="https://github.com/user-attachments/assets/d28425fc-f12a-44ec-a916-90e653ea9dab" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=4DA6FF&center=true&vCenter=true&width=640&lines=Systems+Architect;OS+Designer;Tools+that+just+work;Minimal+by+default.;Built+in+Tunisia+%F0%9F%87%B9%F0%9F%87%B3" alt="Typing animation" />
 
 ---
 
-## `$ 𝓵𝓼 ~/𝓼𝓴𝓲𝓵𝓵𝓼`
+## `$ whoami`
 
-<div align="center">
+**Silvercore (s1lverarch)** · Tunisia
 
-| 𝓟𝓻𝓸𝓳𝓮𝓬𝓽 | 𝓓𝓮𝓼𝓬𝓻𝓲𝓹𝓽𝓲𝓸𝓷 | 𝓢𝓽𝓪𝓬𝓴 |
-|:-------:|:------------|:-----:|
-| **[🐧 𝓢𝓲𝓵𝓿𝓮𝓻𝓐𝓻𝓬𝓱 𝓛𝓲𝓷𝓾𝔁](https://github.com/s1lverarch/silverarch-repo)**  | 𝓕𝓲𝓻𝓼𝓽 𝓣𝓾𝓷𝓲𝓼𝓲𝓪𝓷 𝓐𝓻𝓬𝓱-𝓫𝓪𝓼𝓮𝓭 𝓛𝓲𝓷𝓾𝔁 𝓭𝓲𝓼𝓽𝓻𝓸. 𝓜𝓲𝓷𝓲𝓶𝓪𝓵, 𝓯𝓪𝓼𝓽. | `𝓑𝓪𝓼𝓱` `𝓐𝓻𝓬𝓱` `𝓹𝓪𝓬𝓶𝓪𝓷` |
-| **[📦 𝓢𝓵𝓲𝓽𝓮](https://github.com/s1lverarch/slite)**  | 𝓘𝓷𝓭𝓮𝓹𝓮𝓷𝓭𝓮𝓷𝓽 𝓻𝓸𝓸𝓽𝓵𝓮𝓼𝓼 𝓬𝓸𝓷𝓽𝓪𝓲𝓷𝓮𝓻 𝓮𝓷𝓰𝓲𝓷𝓮. 50 𝓭𝓲𝓼𝓽𝓻𝓸𝓼, 𝓷𝓸 𝓭𝓲𝓼𝓽𝓻𝓸𝓫𝓸𝔁, 𝓷𝓸 𝓹𝓸𝓭𝓶𝓪𝓷, 𝓷𝓸 𝓭𝓪𝓮𝓶𝓸𝓷. | `𝓖𝓸` `𝓹𝓻𝓸𝓸𝓽` |
-| **[🌐 𝓢𝓲𝓵𝓿𝓮𝓻𝓐𝓻𝓬𝓱 𝓦𝓮𝓫](https://s1lverarch.github.io/linuxdistro/)** | 𝓞𝓯𝓯𝓲𝓬𝓲𝓪𝓵 𝓵𝓪𝓷𝓭𝓲𝓷𝓰 𝓹𝓪𝓰𝓮 𝓯𝓸𝓻 𝓢𝓲𝓵𝓿𝓮𝓻𝓐𝓻𝓬𝓱 𝓛𝓲𝓷𝓾𝔁 𝓹𝓻𝓸𝓳𝓮𝓬𝓽. | `𝓗𝓣𝓜𝓛` `𝓒𝓢𝓢` |
-</div>
+- Builds **SilverArch Linux**: a minimal Arch-based distro with its own signed repo, installer and tools
+- Works in **Go, Nim, Lua, Python and Bash**
+- Plans first, then builds: study the system, test it, ship it
+- Languages: **English, Arabic, French, Russian**
 
----
+## `$ ls ~/projects`
 
-## `$ 𝓰𝓲𝓽 𝓼𝓽𝓪𝓽𝓼`
+| Project | What it does | Stack |
+|:--|:--|:--:|
+| **[SilverArch Linux](https://s1lverarch.github.io/linuxdistro/)** | Minimal Arch-based distro. Live ISO, installer, boot menus, first-boot log. | `Arch` `Bash` `Web` |
+| **[silvernebula](https://github.com/s1lverarch/silvernebula)** | Signed pacman repository for SilverArch (`x86_64`), with the keyring and build scripts | `Bash` `pacman` |
+| **[SilverSaphire (silverss)](https://github.com/s1lverarch/SilverSaphire)** | Guided terminal installer with themes, timezone input and a full install flow | `Go` `Nim` |
+| **[Slite](https://github.com/s1lverarch/slite)** | Rootless, proot-based container engine for many distributions. No daemon, no sudo | `Go` |
+| **[silverpurge](https://github.com/s1lverarch/silverpurge)** | System cleanup: orphans, cache, logs, trash, thumbnails. Dry-run by default | `Nim` |
+| **[silverflux](https://github.com/s1lverarch/silverflux)** | One command for mirror ranking, pacman and AUR upgrades | `Lua` |
+| **[silvergrab](https://github.com/s1lverarch/silvergrab)** | pacman wrapper with a paru-style interface | `Go` |
 
-<div align="center">
+## `$ git stats`
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=s1lverarch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=010308&title_color=4DA6FF&icon_color=4DA6FF&text_color=B0C4DE"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1lverarch&layout=compact&theme=tokyonight&hide_border=true&bg_color=010308&title_color=4DA6FF&text_color=B0C4DE"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=s1lverarch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=010308&title_color=4DA6FF&icon_color=00FF99&text_color=B0C4DE" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1lverarch&layout=compact&theme=tokyonight&hide_border=true&bg_color=010308&title_color=4DA6FF&text_color=B0C4DE" />
 
-</div>
+<img src="https://streak-stats.demolab.com/?user=s1lverarch&theme=tokyonight&hide_border=true&background=010308&ring=4DA6FF&fire=00FF99&currStreakLabel=4DA6FF" width="48%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=s1lverarch&theme=tokyo-night&hide_border=true&bg_color=010308&color=4DA6FF&line=00FF99" width="48%" />
+
+<a href="https://github.com/s1lverarch/slite"><img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=slite&theme=tokyonight&hide_border=true" width="48%" /></a>
+<a href="https://github.com/s1lverarch/silvernebula"><img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=silvernebula&theme=tokyonight&hide_border=true" width="48%" /></a>
+<a href="https://github.com/s1lverarch/SilverSaphire"><img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=SilverSaphire&theme=tokyonight&hide_border=true" width="48%" /></a>
+<a href="https://github.com/s1lverarch/linuxdistro"><img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=linuxdistro&theme=tokyonight&hide_border=true" width="48%" /></a>
+
+## `$ cat ~/philosophy`
+
+> *Study the system first. Plan the change. Test it. Then ship it.*
+
+- **Minimal by default:** no desktop, no telemetry, nothing you did not ask for
+- **Trust but verify:** every package is signed, every script can be read
+- **Yours to choose:** init, desktop and tools are your decision
+
+<img width="600" height="150" alt="api" src="https://github.com/user-attachments/assets/7e6478e6-cd58-4797-926e-698606aed68c" />
 
 
-<div align="center">
+## `$ explore`
 
-<img src="https://github-stats-extended.vercel.app/api?username=s1lverarch&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=s1lverarch&theme=tokyonight&hide_border=true" width="48%" />
+The full experience (wallpaper, liquid-glass interface, Orbitron, language switch, command reference and package search) is on the website:
 
-<br>
+[![Website](https://img.shields.io/badge/Website-s1lverarch.github.io-00FF99?style=for-the-badge&logo=githubpages&logoColor=black)](https://s1lverarch.github.io/linuxdistro/)
+[![](https://visitcount.itsvg.in/api?id=s1lverarch&label=Profile%20Views&color=11&icon=3&pretty=false)](https://visitcount.itsvg.in)
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=s1lverarch&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=s1lverarch&theme=tokyo-night&hide_border=true" width="48%" />
-
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=s1lverarch&theme=tokyonight&no-frame=true&row=1&column=7" width="95%" />
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/s1lverarch/slite">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=slite&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="https://github.com/s1lverarch/silverarch-repo">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=silverarch-repo&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="https://github.com/s1lverarch/js.org">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=js.org&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="https://github.com/s1lverarch/linuxdistro<img width="800" height="450" alt="silvercore" src="https://github.com/user-attachments/assets/76d2dc04-10aa-4a99-b27b-c8ac66fc91e9" />
-">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=s1lverarch&repo=linuxdistro&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-
-</div>
-
----
-
-## `$ 𝓹𝓲𝓷𝓰 -𝓬1 𝓼𝓲𝓵𝓿𝓮𝓻𝓬𝓸𝓻𝓮`
-
-<div align="center">
+## `$ ping -c1 silvercore`
 
 [![Discord](https://img.shields.io/badge/Discord-SilverArch_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/eBgVHSPru9)
-[![Wiki](https://img.shields.io/badge/Wiki-SilverArch_Linux-4DA6FF?style=for-the-badge&logo=wikidot&logoColor=white)](https://silverarchlinux.miraheze.org/wiki/)
+[![Wiki](https://img.shields.io/badge/Wiki-SilverArch_Linux-4DA6FF?style=for-the-badge&logo=wikidotjs&logoColor=white)](https://silverarchlinux.miraheze.org/wiki/)
 [![GitHub](https://img.shields.io/badge/GitHub-s1lverarch-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s1lverarch)
 [![Email](https://img.shields.io/badge/Proton-s1lv3rcore-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:s1lv3rcore@proton.me)
 
-</div>
-
 ---
 
-<div align="center">
-<sub>
-<code>𝓢𝓲𝓵𝓿𝓮𝓻𝓐𝓻𝓬𝓱 𝓛𝓲𝓷𝓾𝔁 — 𝓕𝓲𝓻𝓼𝓽 𝓣𝓾𝓷𝓲𝓼𝓲𝓪𝓷 𝓐𝓻𝓬𝓱 𝓭𝓲𝓼𝓽𝓻𝓸</code>
-</sub>
-</div>
-
+<img width="545" height="100" alt="screenshot_20261107_213504-region" src="https://github.com/user-attachments/assets/e1c94e63-1851-43e2-b26d-943d2cbeb598" />
