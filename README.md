@@ -25,6 +25,7 @@
 | **[silverpurge](https://github.com/s1lverarch/silverpurge)** | System cleanup: orphans, cache, logs, trash, thumbnails. Dry-run by default | `Nim` |
 | **[silverflux](https://github.com/s1lverarch/silverflux)** | One command for mirror ranking, pacman and AUR upgrades | `Lua` |
 | **[silvergrab](https://github.com/s1lverarch/silvergrab)** | pacman wrapper with a paru-style interface | `Go` |
+| **[Noor - AD Free Foss Muslim Prayer App](https://github.com/s1lverarch/noor)** | Minimal FOSS Muslim Prayer And Quran App. Still Working On It (Comming Soon). | `Kotlin` `ADB` `.apk App` |
 
 ## `$ git stats`
 
