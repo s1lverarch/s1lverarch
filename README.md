@@ -10,9 +10,9 @@
 **Silvercore (s1lverarch)** · Tunisia
 
 - Builds **SilverArch Linux**: a minimal Arch-based distro with its own signed repo, installer and tools
-- Works in **Go, Nim, Lua, Python and Bash**
+- Works in **Go, Nim, Lua, Python, Bash, Fish, JS, HTML, And Even Kotlin **
 - Plans first, then builds: study the system, test it, ship it
-- Languages: **English, Arabic, French, Russian**
+- Languages: **English, Arabic, French**
 
 ## `$ ls ~/projects`
 
