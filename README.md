@@ -7,10 +7,10 @@
 
 ## `$ whoami`
 
-**Silvercore (s1lverarch)** · Tunisia
+**Silvercore (s1lverarch)** · Tunisia | Not Available For Hiring 
 
 - Builds **SilverArch Linux**: a minimal Arch-based distro with its own signed repo, installer and tools
-- Works in **Go, Nim, Lua, Python, Bash, Fish, JS, HTML, And Even Kotlin **
+- Works in **Go, Nim, Lua, Python, Bash, Fish, JS, HTML, And Even Kotlin**
 - Plans first, then builds: study the system, test it, ship it
 - Languages: **English, Arabic, French**
 
@@ -51,15 +51,10 @@
 <img width="600" height="150" alt="api" src="https://github.com/user-attachments/assets/7e6478e6-cd58-4797-926e-698606aed68c" />
 
 
-## `$ explore`
-
-The full experience (wallpaper, liquid-glass interface, Orbitron, language switch, command reference and package search) is on the website:
+## `$ ping -c1 silvercore`
 
 [![Website](https://img.shields.io/badge/Website-s1lverarch.github.io-00FF99?style=for-the-badge&logo=githubpages&logoColor=black)](https://s1lverarch.github.io/linuxdistro/)
 [![](https://visitcount.itsvg.in/api?id=s1lverarch&label=Profile%20Views&color=11&icon=3&pretty=false)](https://visitcount.itsvg.in)
-
-## `$ ping -c1 silvercore`
-
 [![Discord](https://img.shields.io/badge/Discord-SilverArch_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/eBgVHSPru9)
 [![Wiki](https://img.shields.io/badge/Wiki-SilverArch_Linux-4DA6FF?style=for-the-badge&logo=wikidotjs&logoColor=white)](https://silverarchlinux.miraheze.org/wiki/)
 [![GitHub](https://img.shields.io/badge/GitHub-s1lverarch-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s1lverarch)
