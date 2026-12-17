@@ -13,6 +13,9 @@
 - Works in **Go, Nim, Lua, Python, Bash, Fish, JS, HTML, And Even Kotlin**
 - Plans first, then builds: study the system, test it, ship it
 - Languages: **English, Arabic, French**
+- Website ScreenShot
+-  <img width="637" height="1011" alt="Screenshot 2026-12-17 at 14-12-11 SilverArch Linux Distribution" src="https://github.com/user-attachments/assets/2c249ab2-69b0-48c5-8ff8-33841a42d2bb" />
+
 
 ## `$ ls ~/projects`
 
