@@ -1,4 +1,9 @@
 <div align="center">
+
+<img width="64" height="64" alt="logo_mandala_grey" src="https://github.com/user-attachments/assets/fd17d48e-31d8-4b69-875e-63dbfbb879c2" />
+
+---
+  
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=4DA6FF&center=true&vCenter=true&width=640&lines=Systems+Architect;OS+Designer;Tools+that+just+work;Minimal+by+default.;Built+in+Tunisia+%F0%9F%87%B9%F0%9F%87%B3" alt="Typing animation" />
 
 ---
@@ -13,9 +18,6 @@
 - Languages: **English, Arabic, French**
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=s1lverarch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=010308&title_color=4DA6FF&icon_color=00FF99&text_color=B0C4DE" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1lverarch&layout=compact&theme=tokyonight&hide_border=true&bg_color=010308&title_color=4DA6FF&text_color=B0C4DE" />
-<img src="https://streak-stats.demolab.com/?user=s1lverarch&theme=tokyonight&hide_border=true&background=010308&ring=4DA6FF&fire=00FF99&currStreakLabel=4DA6FF" width="48%" />
-
 
 ## `$ cat ~/philosophy`
 
