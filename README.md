@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1258" height="175" alt="image" src="https://github.com/user-attachments/assets/cd351818-c1af-4fff-a3fb-66745d295669" />
+<img width="1258" height="175" alt="image" src="https://github.com/user-attachments/assets/d1d2e1e9-2e46-4a70-8cbe-eb9296775ee7" />
 
 ---
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=16&pause=1000&color=C55CFF&center=true&vCenter=true&width=435&lines=Free+Palestine.;Built+for+speed+and+control;Built+by+Silvercore;Tunisian+indie%2C+Arch-based%2C+minimal;+Minimal+By+Default.)](https://git.io/typing-svg)
@@ -56,6 +56,8 @@
 </p>
 
 ---
+
+<p align="center">
 
 ## `$ cat ~/vids`
 
