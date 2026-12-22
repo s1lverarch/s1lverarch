@@ -1,8 +1,11 @@
 <div align="center">
 
 <img width="64" height="64" alt="logo_mandala_grey" src="https://github.com/user-attachments/assets/fd17d48e-31d8-4b69-875e-63dbfbb879c2" />
+
 ---
+
 <img width="1500" height="400" alt="template" src="https://github.com/user-attachments/assets/e942082b-fb04-41cb-a224-8e7ab5601b1c" />
+
 ---
   
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=4DA6FF&center=true&vCenter=true&width=640&lines=Systems+Architect;OS+Designer;Tools+that+just+work;Minimal+by+default.;Built+in+Tunisia+%F0%9F%87%B9%F0%9F%87%B3" alt="Typing animation" />
@@ -11,7 +14,7 @@
 
 ## `$ whoami`
 
-**Silvercore (s1lverarch)** · Tunisia | Not Available For Hiring 
+**Silvercore (s1lverarch)** · Tunisia 
 
 - Builds **SilverArch Linux**: a minimal Arch-based distro with its own signed repo, installer and tools
 - Works in **Go, Nim, Lua, Python, Bash, Fish, JS, HTML, And Even Kotlin**
