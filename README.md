@@ -19,6 +19,9 @@
 ## `$ whoami`
 
 **Silvercore (s1lverarch)** · Tunisia
+The magnificence of Silver remains essence.   
+Study the system first. Plan the change. Test it. Then ship it.
+> Utilities Developer - From +216
 
 - Builds **SilverArch Linux**: minimal Arch-based distro with its own signed repo, installer (`silverss`), and tools
 - Builds **Noor**: FOSS Muslim prayer &amp; Hijri calendar app in Kotlin / Jetpack Compose
