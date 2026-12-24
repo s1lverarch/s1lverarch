@@ -18,7 +18,7 @@
 
 ## `$ whoami`
 
-**Silvercore (s1lverarch)** · Tunisia
+**Silvercore (s1lverarch)** / 
 The magnificence of Silver remains essence.   
 Study the system first. Plan the change. Test it. Then ship it.
 > Utilities Developer - From +216
