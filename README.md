@@ -6,7 +6,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=16&pause=1000&color=C55CFF&center=true&vCenter=true&width=435&lines=Free+Palestine.;Built+for+speed+and+control;Built+by+Silvercore;Tunisian+indie%2C+Arch-based%2C+minimal;+Minimal+By+Default.)](https://git.io/typing-svg)
 ---
 
-[![Website](https://img.shields.io/badge/Website-s1lverarch.github.io-c4a7e7?style=for-the-badge&logo=githubpages&logoColor=141318)](https://s1lverarch.github.io/linuxdistro/)
+[![Website](https://img.shields.io/badge/Website-s1lverarch-c4a7e7?style=for-the-badge&logo=iCloud&logoColor=141318)](https://silverarch.pages.dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-s1lverarch-141318?style=for-the-badge&logo=github&logoColor=d8b4fe)](https://github.com/s1lverarch)
 [![Discord](https://img.shields.io/badge/Discord-SilverArch-9333ea?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/eBgVHSPru9)
 [![Wiki](https://img.shields.io/badge/Wiki-SilverArch-e879f9?style=for-the-badge&logo=wikidotjs&logoColor=141318)](https://silverarchlinux.miraheze.org/wiki/)
